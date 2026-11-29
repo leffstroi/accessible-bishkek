@@ -21,7 +21,7 @@
   --bg-elevated: #e2e8f0;
   --text: #0f172a;
   --text-muted: #64748b;
-  dec--primary: #0284c7;
+  --primary: #0284c7;
   --primary-dark: #0369a1;
   --shadow: 0 8px 30px rgba(0,0,0,0.12);
 }
@@ -535,32 +535,6 @@ select:focus, textarea:focus {
   margin: 12px 14px;
   font-size: 14px;
   line-height: 1.4;
-}
-
-/* Loading state */
-.loading-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 500;
-  background: var(--bg);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.spinner {
-  width: 40px;
-  height: 40px;
-  border: 3px solid var(--bg-elevated);
-  border-top-color: var(--primary);
-  border-radius: 50%;
-  animation: spin 0.8s linear infinite;
-}
-
-@keyframes spin {
-  to { transform: rotate(360deg); }
 }
 
 /* Empty state */
